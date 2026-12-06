@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "title": "13 dezembro para frente",
+  "owner": {
+    "login": "mateusaranha",
+    "name": "Mateus Aranha Martins",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/91752012?v=4"
+  },
+  "updatedAt": "2026-12-06T16:53:11.701Z",
+  "listed": true,
+  "hymns": [
+    {
+      "id": "hymn-1796575281641-3usyv",
+      "title": "13 dezembro - Apolytikion",
+      "mode": "",
+      "lyrics": "Ἐν πίστει τοὺς Προπάτορας ἐδικαίωσας, τὴν ἐξ Ἐθνῶν δι’ αὐτῶν προμνηστευσάμενος Ἐκκλησίαν. Καυχῶνται ἐν δόξῃ οἱ Ἅγιοι, ὅτι ἐκ σπέρματος αὐτῶν, ὑπάρχει καρπός εὐκλεής, ἡ ἀσπόρως τεκοῦσά σε. Ταῖς αὐτῶν ἱκεσίαις, Χριστὲ ὁ Θεός, σῶσον τὰς ψυχὰς ἡμῶν.",
+      "videoInput": "",
+      "videoId": "",
+      "targetSpeed": 1,
+      "repeatMode": "off",
+      "fontSize": 27,
+      "lineHeight": 1.9,
+      "highlights": [],
+      "melismas": []
+    },
+    {
+      "id": "hymn-1796575594766-ylpbk",
+      "title": "20 dezembro - Apolytikion",
+      "mode": "",
+      "lyrics": "Μεγάλα τὰ τῆς πίστεως κατορθώματα! Ἐν τῇ πηγῇ τῆς φλογός, ὡς ἐπὶ ὕδατος ἀναπαύσεως, οἱ ἅγιοι τρεῖς Παῖδες ἠγάλλοντο· καὶ ὁ Προφήτης Δανιήλ, λεόντων ποιμήν, ὡς προβάτων ἐδείκνυτο. Ταῖς αὐτῶν ἱκεσίαις Χριστὲ ὁ Θεός, σῶσον τὰς ψυχὰς ἡμῶν.",
+      "videoInput": "",
+      "videoId": "",
+      "targetSpeed": 1,
+      "repeatMode": "off",
+      "fontSize": 27,
+      "lineHeight": 1.9,
+      "highlights": [],
+      "melismas": []
+    },
+    {
+      "id": "hymn-1796575804389-otg6z",
+      "title": "20 dezembro - Antefesta",
+      "mode": "",
+      "lyrics": "Ἑτοιμάζου Βηθλεέμ· ἤνοικται πᾶσιν ἡ Ἐδέμ. Εὐτρεπίζου Ἐφραθᾶ, ὅτι τὸ ξύλον τῆς ζωῆς, ἐν τῷ Σπηλαίῳ ἐξήνθησεν ἐκ τῆς Παρθένου. Παράδεισος καὶ γάρ, ἡ ἐκείνης γαστήρ, ἐδείχθη νοητός, ἐν ᾧ τὸ θεῖον φυτόν· ἐξ οὗ φαγόντες ζήσομεν, οὐχὶ δὲ ὡς ὁ Ἀδὰμ τεθνηξόμεθα. Χριστὸς γεννᾶται, τὴν πρὶν πεσοῦσαν, ἀναστήσων εἰκόνα.",
+      "videoInput": "",
+      "videoId": "",
+      "targetSpeed": 1,
+      "repeatMode": "off",
+      "fontSize": 27,
+      "lineHeight": 1.9,
+      "highlights": [],
+      "melismas": []
+    },
+    {
+      "id": "hymn-1796575854467-kz29y",
+      "title": "",
+      "mode": "",
+      "lyrics": "",
+      "videoInput": "",
+      "videoId": "",
+      "targetSpeed": 1,
+      "repeatMode": "off",
+      "fontSize": 27,
+      "lineHeight": 1.9,
+      "highlights": [],
+      "melismas": []
+    }
+  ]
+}
