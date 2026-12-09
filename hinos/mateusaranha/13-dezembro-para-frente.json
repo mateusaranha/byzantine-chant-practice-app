@@ -6,7 +6,7 @@
     "name": "Mateus Aranha Martins",
     "avatarUrl": "https://avatars.githubusercontent.com/u/91752012?v=4"
   },
-  "updatedAt": "2026-12-06T19:52:36.259Z",
+  "updatedAt": "2026-12-09T23:33:04.858Z",
   "listed": true,
   "hymns": [
     {
@@ -56,14 +56,36 @@
       "title": "25 dezembro - Hirmós",
       "mode": "",
       "lyrics": "Μεγάλυνον ψυχή μου, τὴν τιμιωτέραν, καὶ ἐνδοξοτέραν τῶν ἄνω στρατευμάτων.\n\nΜυστήριον ξένον, ὁρῶ καὶ παράδοξον! οὐρανὸν τὸ σπήλαιον· θρόνον Χερουβικόν, τὴν Παρθένον· τὴν φάτνην χωρίον· ἐν ᾧ ἀνεκλήθη ὁ ἀχώρητος, Χριστὸς ὁ Θεός· ὃν ἀνυμνοῦντες μεγαλύνομεν.",
-      "videoInput": "https://www.youtube.com/watch?v=YrDbq-5Rtv4",
-      "videoId": "YrDbq-5Rtv4",
+      "videoInput": "https://www.youtube.com/watch?v=jbSzq8sYlWc",
+      "videoId": "jbSzq8sYlWc",
       "targetSpeed": 1,
       "repeatMode": "off",
       "fontSize": 27,
       "lineHeight": 1.9,
       "highlights": [],
-      "melismas": []
+      "melismas": [],
+      "group": {
+        "id": "group-1796768295470-ee12n",
+        "name": "hirmós"
+      }
+    },
+    {
+      "id": "hymn-1796768249751-vtmjy",
+      "title": "Hirmós",
+      "mode": "",
+      "lyrics": "Μεγάλυνον ψυχή μου, τὴν τιμιωτέραν, καὶ ἐνδοξοτέραν τῶν ἄνω στρατευμάτων.\n\nΜυστήριον ξένον, ὁρῶ καὶ παράδοξον! οὐρανὸν τὸ σπήλαιον· θρόνον Χερουβικόν, τὴν Παρθένον· τὴν φάτνην χωρίον· ἐν ᾧ ἀνεκλήθη ὁ ἀχώρητος, Χριστὸς ὁ Θεός· ὃν ἀνυμνοῦντες μεγαλύνομεν.",
+      "videoInput": "https://www.youtube.com/watch?v=rl_DUBIoVFM",
+      "videoId": "rl_DUBIoVFM",
+      "targetSpeed": 1,
+      "repeatMode": "off",
+      "fontSize": 27,
+      "lineHeight": 1.9,
+      "highlights": [],
+      "melismas": [],
+      "group": {
+        "id": "group-1796768295470-ee12n",
+        "name": "hirmós"
+      }
     },
     {
       "id": "hymn-1796579087045-1cm15",
