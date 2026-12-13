@@ -6,7 +6,7 @@
     "name": "Mateus Aranha Martins",
     "avatarUrl": "https://avatars.githubusercontent.com/u/91752012?v=4"
   },
-  "updatedAt": "2026-12-09T23:33:04.858Z",
+  "updatedAt": "2026-12-13T21:25:27.052Z",
   "listed": true,
   "hymns": [
     {
@@ -142,6 +142,96 @@
       "lineHeight": 1.9,
       "highlights": [],
       "melismas": []
+    },
+    {
+      "id": "hymn-1797196357162-ghnb9",
+      "title": "Ode ix. Katavasia. Mode 1.",
+      "mode": "",
+      "lyrics": "Μεγάλυνον ψυχή μου, τὴν λυτρωσαμένην, ἡμᾶς ἐκ τῆς κατάρας.\n\nΣτέργειν μὲν ἡμᾶς, ὡς ἀκίνδυνον φόβῳ Ῥᾷον σιωπῇ· τῷ πόθῳ δὲ Παρθένε Ὕμνους ὑφαίνειν, συντόνως τεθηγμένους Ἐργῶδές ἐστιν· ἀλλὰ καὶ Μήτηρ σθένος Ὅση πέφυκεν, ἡ προαίρεσις δίδου.",
+      "videoInput": "https://www.youtube.com/watch?v=0n3HaG_Y-_g",
+      "videoId": "0n3HaG_Y-_g",
+      "targetSpeed": 1,
+      "repeatMode": "off",
+      "fontSize": 27,
+      "lineHeight": 1.9,
+      "highlights": [],
+      "melismas": [],
+      "group": {
+        "id": "group-1797196929682-jwvb2",
+        "name": "ode 9 dia 27"
+      }
+    },
+    {
+      "id": "hymn-1797196899615-q4zp0",
+      "title": "Ode ix. Katavasia. Mode 1.",
+      "mode": "",
+      "lyrics": "Μεγάλυνον ψυχή μου, τὴν λυτρωσαμένην, ἡμᾶς ἐκ τῆς κατάρας.\n\nΣτέργειν μὲν ἡμᾶς, ὡς ἀκίνδυνον φόβῳ Ῥᾷον σιωπῇ· τῷ πόθῳ δὲ Παρθένε Ὕμνους ὑφαίνειν, συντόνως τεθηγμένους Ἐργῶδές ἐστιν· ἀλλὰ καὶ Μήτηρ σθένος Ὅση πέφυκεν, ἡ προαίρεσις δίδου.",
+      "videoInput": "https://www.youtube.com/watch?v=oIAAhB0kOmE",
+      "videoId": "oIAAhB0kOmE",
+      "targetSpeed": 1,
+      "repeatMode": "off",
+      "fontSize": 27,
+      "lineHeight": 1.9,
+      "highlights": [],
+      "melismas": [],
+      "group": {
+        "id": "group-1797196929682-jwvb2",
+        "name": "ode 9 dia 27"
+      }
+    },
+    {
+      "id": "hymn-1797196914085-u44z9",
+      "title": "Ode ix. Katavasia. Mode 1.",
+      "mode": "",
+      "lyrics": "Μεγάλυνον ψυχή μου, τὴν λυτρωσαμένην, ἡμᾶς ἐκ τῆς κατάρας.\n\nΣτέργειν μὲν ἡμᾶς, ὡς ἀκίνδυνον φόβῳ Ῥᾷον σιωπῇ· τῷ πόθῳ δὲ Παρθένε Ὕμνους ὑφαίνειν, συντόνως τεθηγμένους Ἐργῶδές ἐστιν· ἀλλὰ καὶ Μήτηρ σθένος Ὅση πέφυκεν, ἡ προαίρεσις δίδου.",
+      "videoInput": "https://www.youtube.com/watch?v=HoKjyJ9GhJ4",
+      "videoId": "HoKjyJ9GhJ4",
+      "targetSpeed": 1,
+      "repeatMode": "off",
+      "fontSize": 27,
+      "lineHeight": 1.9,
+      "highlights": [],
+      "melismas": [],
+      "group": {
+        "id": "group-1797196929682-jwvb2",
+        "name": "ode 9 dia 27"
+      }
+    },
+    {
+      "id": "hymn-1797196107503-fdxu5",
+      "title": "Ode 9 Modo 2 (matinas)",
+      "mode": "",
+      "lyrics": "Μεγάλυνον ψυχή μου, τὴν τιμιωτέραν, καὶ ἐνδοξοτέραν τῶν ἄνω στρατευμάτων.\n\nἈπορεῖ πᾶσα γλῶσσα, εὐφημεῖν πρὸς ἀξίαν· ἰλιγγιᾷ δὲ νοῦς καὶ ὑπερκόσμιος, ὑμνεῖν σε Θεοτόκε· ὅμως ἀγαθὴ ὑπάρχουσα, τὴν πίστιν δέχου· καὶ γὰρ τὸν πόθον οἶδας, τὸν ἔνθεον ἡμῶν· σὺ γὰρ Χριστιανῶν εἶ προστάτις, σὲ μεγαλύνομεν.",
+      "videoInput": "https://www.youtube.com/watch?v=Rkxwb_UyHCQ",
+      "videoId": "Rkxwb_UyHCQ",
+      "targetSpeed": 1,
+      "repeatMode": "off",
+      "fontSize": 27,
+      "lineHeight": 1.9,
+      "highlights": [],
+      "melismas": [],
+      "group": {
+        "id": "group-1797196259795-s59hq",
+        "name": "ode 9 teofania"
+      }
+    },
+    {
+      "id": "hymn-1797196226434-wuqoj",
+      "title": "Ode 9 Modo 2 (matinas)",
+      "mode": "",
+      "lyrics": "Μεγάλυνον ψυχή μου, τὴν τιμιωτέραν, καὶ ἐνδοξοτέραν τῶν ἄνω στρατευμάτων.\n\nἈπορεῖ πᾶσα γλῶσσα, εὐφημεῖν πρὸς ἀξίαν· ἰλιγγιᾷ δὲ νοῦς καὶ ὑπερκόσμιος, ὑμνεῖν σε Θεοτόκε· ὅμως ἀγαθὴ ὑπάρχουσα, τὴν πίστιν δέχου· καὶ γὰρ τὸν πόθον οἶδας, τὸν ἔνθεον ἡμῶν· σὺ γὰρ Χριστιανῶν εἶ προστάτις, σὲ μεγαλύνομεν.",
+      "videoInput": "https://www.youtube.com/watch?v=NnDttQvM1CI",
+      "videoId": "NnDttQvM1CI",
+      "targetSpeed": 1,
+      "repeatMode": "off",
+      "fontSize": 27,
+      "lineHeight": 1.9,
+      "highlights": [],
+      "melismas": [],
+      "group": {
+        "id": "group-1797196259795-s59hq",
+        "name": "ode 9 teofania"
+      }
     }
   ]
 }
