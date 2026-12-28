@@ -6,7 +6,7 @@
     "name": "Mateus Aranha Martins",
     "avatarUrl": "https://avatars.githubusercontent.com/u/91752012?v=4"
   },
-  "updatedAt": "2026-12-25T19:50:59.953Z",
+  "updatedAt": "2026-12-28T21:05:18.236Z",
   "listed": true,
   "hymns": [
     {
@@ -82,7 +82,7 @@
     {
       "id": "hymn-1798220188742-4bg6j",
       "title": "Megaliário liturgia 1/jan",
-      "mode": "",
+      "mode": "1:30",
       "lyrics": "Ἐπὶ σοὶ χαίρει, Κεχαριτωμένη, πᾶσα ἡ κτίσις, Ἀγγέλων τὸ σύστημα, καὶ ἀνθρώπων τὸ γένος, ἡγιασμένε ναέ, καὶ Παράδεισε λογικέ, παρθενικὸν καύχημα· ἐξ ἧς Θεὸς ἐσαρκώθη, καὶ παιδίον γέγονεν, ὁ πρὸ αἰώνων ὑπάρχων Θεὸς ἡμῶν. Τὴν γὰρ σὴν μήτραν, θρόνον ἐποίησε, καὶ τὴν σὴν γαστέρα, πλατυτέραν οὐρανῶν ἀπειργάσατο. Ἐπὶ σοὶ χαίρει, Κεχαριτωμένη, πᾶσα ἡ κτίσις· δόξα σοι.",
       "videoInput": "https://www.youtube.com/watch?v=bFIQ-xpc144",
       "videoId": "bFIQ-xpc144",
@@ -178,24 +178,10 @@
       "melismas": []
     },
     {
-      "id": "hymn-1798222023716-5vl1i",
-      "title": "OBS",
-      "mode": "",
-      "lyrics": "OBS: Magnificat da matinas do dia 1 de janeiro acho que serve para o dia 6 de janeiro.",
-      "videoInput": "",
-      "videoId": "",
-      "targetSpeed": 1,
-      "repeatMode": "off",
-      "fontSize": 27,
-      "lineHeight": 1.9,
-      "highlights": [],
-      "melismas": []
-    },
-    {
       "id": "hymn-1798223869705-rg8eg",
-      "title": "",
+      "title": "Ode 9",
       "mode": "",
-      "lyrics": "Magnificat dia 6/jan (não serve para o dia 1/jan)\n\nhttps://www.youtube.com/watch?v=eV2I72tiTpo\n\nOutras pendências: verificar se faltou algo.\n\n*Ode 9 do dia primeiro.",
+      "lyrics": "Ode 9 1/jan\nhttps://www.youtube.com/watch?v=wV3cf5Bz0Wk\n\nOde 9 6/jan\n\nhttps://www.youtube.com/watch?v=eV2I72tiTpo",
       "videoInput": "",
       "videoId": "",
       "targetSpeed": 1,
