@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "title": "Kondakions dia 1, 3 e 6 de janeiro",
+  "owner": {
+    "login": "mateusaranha",
+    "name": "Mateus Aranha Martins",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/91752012?v=4"
+  },
+  "updatedAt": "2026-12-28T21:06:22.628Z",
+  "listed": true,
+  "hymns": [
+    {
+      "id": "hymn-1798220867355-b8fym",
+      "title": "Kondakion 1/jan",
+      "mode": "",
+      "lyrics": "Ὁτῶν ὅλων Κύριος, Περιτομὴν ὑπομένει, καὶ βροτῶν τὰ πταίσματα, ὡς ἀγαθὸς περιτέμνει· δίδωσι τὴν σωτηρίαν, σήμερον κόσμῳ, χαίρει δὲ ἐν τοῖς ὑψίστοις, καὶ ὁ τοῦ Κτίστου, ἱεράρχης καὶ φωσφόρος, ὁ θεῖος μύστης Χριστοῦ Βασίλειος.",
+      "videoInput": "https://www.youtube.com/watch?v=Ip68ZzDVR-o",
+      "videoId": "Ip68ZzDVR-o",
+      "targetSpeed": 1,
+      "repeatMode": "off",
+      "fontSize": 27,
+      "lineHeight": 1.9,
+      "highlights": [],
+      "melismas": []
+    },
+    {
+      "id": "hymn-1798221077111-11p7o",
+      "title": "Kondakion 3/jan",
+      "mode": "",
+      "lyrics": "Ἐν τοῖς ῥείθροις σήμερον τοῦ Ἰορδάνου, γεγονὼς ὁ Κύριος, τῷ Ἰωάννῃ ἐκβοᾷ· Μὴ δειλιάσῃς βαπτίσαι με· σῶσαι γὰρ ἥκω, Ἀδὰμ τὸν πρωτόπλαστον.",
+      "videoInput": "https://www.youtube.com/watch?v=54N-Ve0VpmI",
+      "videoId": "54N-Ve0VpmI",
+      "targetSpeed": 1,
+      "repeatMode": "off",
+      "fontSize": 27,
+      "lineHeight": 1.9,
+      "highlights": [],
+      "melismas": []
+    },
+    {
+      "id": "hymn-1798221255223-rtgb6",
+      "title": "Kondakion 6/jan",
+      "mode": "",
+      "lyrics": "Ἐπεφάνης σήμερον τῇ οἰκουμένῃ, καὶ τὸ φῶς σου Κύριε, ἐσημειώθη ἐφ’ ἡμᾶς, ἐν ἐπιγνώσει ὑμνοῦντάς σε· Ἦλθες ἐφάνης τὸ Φῶς τὸ ἀπρόσιτον.",
+      "videoInput": "https://www.youtube.com/watch?v=Q7ZYZ8v2s4c",
+      "videoId": "Q7ZYZ8v2s4c",
+      "targetSpeed": 1,
+      "repeatMode": "off",
+      "fontSize": 27,
+      "lineHeight": 1.9,
+      "highlights": [],
+      "melismas": []
+    }
+  ]
+}
